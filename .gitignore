@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest
+.pytest_cache/
+
+# Reportes, logs y capturas generados por los tests
+reports/
+logs/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Editor
+.vscode/
+.idea/

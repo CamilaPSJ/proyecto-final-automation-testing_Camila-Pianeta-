@@ -28,6 +28,7 @@ def test_carrito_navegar(CarritoPage):
     assert "/cart.html" in URL , "ERROR: No se encuentra en /cart.html"
 
 
+
 def test_carrito_comprobar_productos(CarritoPage):
     nombre_agregado = CarritoPage.Nombre_Primer_Producto()
     CarritoPage.Boton_Agregar().click()
