@@ -1,11 +1,19 @@
+import pytest
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from utils.helpers import logger
 from pages.LoginPage import LoginPage
+from data.datos import datos_login
 # Los modulos son con minuscula al principio, son "troncos" por asi decir
 # Las clase con Mayuscula al princpio, son "ramas"
 
+@pytest.mark.parametrize("usuario, password", datos_login)
+def login_data_bundle(navegador,usuario,password):
+    login_page = LoginPage(navegador)
+    login_page.login(usuario, password)
+
+    assert "inventory" in navegador.current_url
 
 
 

@@ -1,13 +1,9 @@
-
 import pytest
 import pathlib
 import re
 import base64
 import pytest_html
 from pathlib import Path
-
-
-
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
